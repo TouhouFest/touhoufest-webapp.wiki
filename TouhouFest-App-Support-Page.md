@@ -8,3 +8,11 @@ The TouhouFest staff may be contacted at touhoufest@gmail.com for any questions 
 
 1. How do I update the app with new changes if they come?
 
+New changes may be checked for by visiting your mobile device's app store.
+
+2. How do I favorite events I like?
+
+All events have a star icon to the right of the screen. To favorite events, tap on this star icon for any events you like. Next, tap on the "Starred" tab at the bottom of your screen. The app will now exclusively show events that you've favorited. You may also favorite any event inside its event details.
+
+3. How do I filter for events?
+
