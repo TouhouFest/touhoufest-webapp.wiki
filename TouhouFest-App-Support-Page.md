@@ -16,3 +16,4 @@ All events have a star icon to the right of the screen. To favorite events, tap 
 
 3. How do I filter for events?
 
+Filters may be selected either by tapping on the "Edit Filters" section on the top right of the screen or by tapping on the "Filters" tab on the bottom right of the screen.
