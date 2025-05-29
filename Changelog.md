@@ -1,5 +1,16 @@
 # changelog for version about to be released
 
+- add maid academy menu
+- artist/vendors changes for touhou m1 grand prix, vampy land, mintchokuma, touhou hobby society
+- slight wording changes for clarity
+- image filesize reductions
+- patched missing characters from cosplay photoshoot listings
+- added remaining *.5 touhou games and printworks to photoshoot listings
+- add sponsor details
+- add QR code instructions
+
+# version 97
+
 - hotfix for status bar and home bar mixing in with app on certain devices
 - updated DJ photos
 - minor event description updates
