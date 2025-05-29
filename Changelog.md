@@ -8,6 +8,7 @@
 - added remaining *.5 touhou games and printworks to photoshoot listings
 - add sponsor details
 - add QR code instructions
+- slight panel description adjustment
 
 # version 97
 
