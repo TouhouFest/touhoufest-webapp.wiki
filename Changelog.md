@@ -9,6 +9,7 @@
 - add sponsor details
 - add QR code instructions
 - slight panel description adjustment
+- added free spaces for pine wind garden
 
 # version 97
 
