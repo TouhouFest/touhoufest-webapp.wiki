@@ -1,4 +1,12 @@
-# changelog for version about to be released
+# version most released
+
+- patch partyu image and link
+- update pumpking image
+- change artist alley map and displayed seating assignments
+- guest q & a panel description adjustments
+- adjust sukusuku panel timeslot and industry guest q&a session timeslot
+
+# version 100
 
 - add maid academy menu
 - artist/vendors changes for touhou m1 grand prix, vampy land, mintchokuma, touhou hobby society
